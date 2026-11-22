@@ -3,6 +3,7 @@
 Dual-board MicroPython bridge that receives RadioHead-style LoRa packets on an RFM95, forwards them over UART, and publishes them to a Node-RED WebSocket over Ethernet.
 
 temperature probe sensor [Local LoRa Temperature Probe Sensor](https://github.com/scottlecomte/Local-LoRa-Temperature-Probe-Sensor).
+multi-function button [LoRaLAN Tap](https://github.com/scottlecomte/LoRaLAN-Tap).
 environment readings and rain tips sensor [Local LoRa Weather Station](https://github.com/scottlecomte/Local-LoRa-Weather-Station).
 gate open/closed sensor [Local LoRa Gate Sensor](https://github.com/scottlecomte/Local-LoRa-Gate-Sensor).
 Moisture sensor [Local LoRa Moisture Sensor](https://github.com/scottlecomte/Local-LoRa-Moisture-Sensor).
